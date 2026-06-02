@@ -1,0 +1,32 @@
+# Python virtual environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Local configuration and private keys
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Scraper and arbitrage reports / logs
+reports/
+*.html
+
+# IDE configs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+*.lock

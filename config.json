@@ -1,0 +1,23 @@
+{
+  "filters": {
+    "max_hours_left": 24,
+    "max_bids": 3,
+    "max_current_price": 100.0
+  },
+  "fees": {
+    "johnpye_bp_rate": 0.25,
+    "johnpye_vat_rate": 0.20,
+    "johnpye_default_shipping_ex_vat": 7.99,
+    "ebay_default_shipping_to_buyer": 3.99,
+    "ebay_business_fvf_rate": 0.128,
+    "ebay_business_fixed_fee": 0.30,
+    "ebay_business_regulatory_fee": 0.0035
+  },
+  "profile": {
+    "seller_type": "private"
+  },
+  "search": {
+    "ebay_base_url": "https://www.ebay.co.uk/sch/i.html",
+    "johnpye_base_url": "https://www.johnpyeauctions.co.uk"
+  }
+}
